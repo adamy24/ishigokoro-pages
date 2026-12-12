@@ -368,3 +368,47 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+
+Commented game collection
+Go Game Guru, commentary by An Younggil 8p. Original SGF text packaged in JSON for noncommercial study. Display, navigation and separate study explanations by Ishigokoro. The game collection is licensed under CC BY-NC-SA 4.0, including any adaptations. No endorsement implied.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+https://github.com/gogameguru/commented-go-games/tree/7b8130eee59c83a895bc01222f21df0e4819e756
+2015/10/Zen19S-vs-fj-20151003-Commentary-An-Younggil.sgf
+2016/01/Fan-Hui-vs-AlphaGo-20151009-Commentary-An-Younggil.sgf
+2016/05/20160309-Lee-Sedol-vs-AlphaGo-Commentary-An-Younggil.sgf
+2015/09/Shi-Yue-vs-Park-Younghun-20150908-Commentary-An-Younggil.sgf
+2015/06/Mi-Yuting-vs-Gu-Li-20131202-Commentary-An-Younggil.sgf
+2015/09/Tang-Weixing-vs-Lee-Sedol-20150901-Commentary-An-Younggil.sgf
+2015/06/Gu-Li-vs-Zhou-Ruiyang-20150603-Commentary-An-Younggil.sgf
+2015/07/Takemiya-Masaki-vs-Cho-Chikun-20150711-Commentary-An-Younggil.sgf
+2015/08/Yamashita-Keigo-vs-Iyama-Yuta-20150629-Commentary-An-Younggil.sgf
+
+ts-fsrs 5.4.2
+MIT License
+
+Copyright (c) 2026 Open Spaced Repetition
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Samsung Cup finals 2021–2025
+Game records from Andries E. Brouwer’s public domain Database of Go Games at CWI.
+https://homepages.cwi.nl/~aeb/go/games/
+https://homepages.cwi.nl/~aeb/go/games/games/Samsung/
+Study prompts are original Ishigokoro material.
