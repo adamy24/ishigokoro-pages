@@ -336,6 +336,7 @@ via the default library of Joseki Sage, https://github.com/JosekiSage/Joseki-Sag
 JS-Default-Library.json Git blob b5d8e5b1f26e5376d4d97b512f9b7e63367c12fa
 Changes by Ishigokoro: extracted moves and a subset of category labels, normalized coordinates,
 merged symmetric paths, excluded one illegal branch and marked conflicting assessments.
+Some study sequences show continuations from matching positions with a different move order.
 The adapted supplemental collection is provided under the same Creative Commons
 Attribution-NonCommercial-ShareAlike 4.0 International license.
 https://creativecommons.org/licenses/by-nc-sa/4.0/
@@ -343,6 +344,7 @@ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
 
 Selected Josekipedia community moves and category identifiers
 https://josekipedia.com/ via GoRecall, https://github.com/joeykblack/gorecall
+GoRecall revision 338e3f15aef52a1579d3603d0d97fb59205904b4.
 Exported positions, without commentary. Coordinate and format conversion by Ishigokoro.
 
 MIT License
