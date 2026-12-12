@@ -337,7 +337,10 @@ JS-Default-Library.json Git blob b5d8e5b1f26e5376d4d97b512f9b7e63367c12fa
 Changes by Ishigokoro: extracted moves and a subset of category labels, normalized coordinates,
 merged symmetric paths, excluded one illegal branch and marked conflicting assessments.
 Some study sequences show continuations from matching positions with a different move order.
-The adapted supplemental collection is provided under the same Creative Commons
+The optional reader opens the same public Joseki Sage library directly on request.
+Selected OGS community comments are filtered and adjusted for coordinates, directions and
+stone colors in the browser. No comment text from this collection ships with the app.
+The adapted supplemental collection, including these selections, is provided under the same Creative Commons
 Attribution-NonCommercial-ShareAlike 4.0 International license.
 https://creativecommons.org/licenses/by-nc-sa/4.0/
 https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
