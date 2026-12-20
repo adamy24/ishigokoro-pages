@@ -415,3 +415,18 @@ Game records from Andries E. Brouwer’s public domain Database of Go Games at C
 https://homepages.cwi.nl/~aeb/go/games/
 https://homepages.cwi.nl/~aeb/go/games/games/Samsung/
 Study prompts are original Ishigokoro material.
+
+Ungraded tsumego
+Beginner 3 and 4 by Omer Faruq, XTOS Licorice
+https://github.com/omer-faruq-xteink/touch-licorice-apps/blob/779680b4a283f2bc16afc0da58b37e32b54c9d40/apps/tsumego/data/beginner.txt#L3-L4
+These adaptations are available under CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+Easy 01 and 02 by Go Game Guru, David Ormerod and An Younggil 8p
+https://github.com/gogameguru/go-problems/blob/eee12b2e39d59dbe81a8b9eaa7d4f103978d9224/weekly-go-problems/easy/ggg-easy-01.sgf
+https://github.com/gogameguru/go-problems/blob/eee12b2e39d59dbe81a8b9eaa7d4f103978d9224/weekly-go-problems/easy/ggg-easy-02.sgf
+These adaptations are available under CC BY-NC-SA 4.0
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Ishigokoro adapted coordinates, views and variations and added prompts,
+explanations and KataGo readings. No endorsement is implied.
